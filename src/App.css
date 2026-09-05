@@ -1,0 +1,122 @@
+/* Main Page Container */
+.page-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 48px 20px;
+}
+
+/* Centered Content Wrapper matching mobile view proportion */
+.content-box {
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header Title */
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #000000;
+  text-align: center;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin-bottom: 24px;
+}
+
+/* Toggle Button */
+.toggle-button {
+  width: 100%;
+  max-width: 260px;
+  padding: 12px 20px;
+  border: 1.5px solid #111827;
+  border-radius: 12px;
+  background-color: #ffffff;
+  color: #111827;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.toggle-button:hover {
+  background-color: #f3f4f6;
+}
+
+.toggle-button:active {
+  transform: scale(0.98);
+}
+
+/* Text Analyser Card */
+.analyser-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+/* Subheading */
+.analyser-title {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #000000;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+/* Textarea input */
+.text-input {
+  width: 100%;
+  min-height: 220px;
+  padding: 12px 14px;
+  border: 1.5px solid #9ca3af;
+  border-radius: 14px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #111827;
+  outline: none;
+  resize: vertical;
+  background-color: #ffffff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.text-input:focus {
+  border-color: #111827;
+  box-shadow: 0 0 0 2px rgba(17, 24, 39, 0.1);
+}
+
+.text-input::placeholder {
+  color: #6b7280;
+}
+
+/* Words and Characters Counter */
+.counter-details {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.counter-details p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111827;
+  line-height: 1.4;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
